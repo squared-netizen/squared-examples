@@ -6,6 +6,7 @@
       { "type": "label", "text": "-", "bind": "settings.volume" } ],
     [ { "type": "slider", "min": 0.0, "max": 10.0, "step": 1.0, "bind": "settings.volume",
         "fill_x": true, "span": 2 } ],
+    [ { "type": "space", "grow": true, "span": 2 } ],
     [ { "type": "button", "text": "Back", "tap": "back", "span": 2 } ]
   ]
 }
